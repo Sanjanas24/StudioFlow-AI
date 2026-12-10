@@ -1,0 +1,108 @@
+
+{
+  "version": "1.0",
+  "name": "StudioFlow AI Prompt Library",
+  "description": "Curated sample prompts for AI image and video creation.",
+  "prompts": [
+    {
+      "id": 1,
+      "title": "Futuristic Smart City",
+      "category": "Technology",
+      "mode": "image",
+      "prompt": "A futuristic smart city at night with glowing skyscrapers, flying vehicles, cinematic lighting and incredible architectural detail.",
+      "style": "Realistic",
+      "aspectRatio": "16:9",
+      "tags": ["city", "technology", "future"]
+    },
+    {
+      "id": 2,
+      "title": "Magical Floating Castle",
+      "category": "Fantasy",
+      "mode": "image",
+      "prompt": "A magical castle floating above soft clouds, surrounded by glowing stars and beautiful fantasy landscapes.",
+      "style": "Fantasy",
+      "aspectRatio": "16:9",
+      "tags": ["castle", "magic", "fantasy"]
+    },
+    {
+      "id": 3,
+      "title": "Mountain Sunrise",
+      "category": "Nature",
+      "mode": "image",
+      "prompt": "A peaceful mountain landscape during sunrise with golden sunlight, misty valleys and a crystal-clear lake.",
+      "style": "Cinematic",
+      "aspectRatio": "16:9",
+      "tags": ["mountains", "sunrise", "nature"]
+    },
+    {
+      "id": 4,
+      "title": "Cyberpunk Portrait",
+      "category": "Portrait",
+      "mode": "image",
+      "prompt": "A detailed cinematic portrait with futuristic neon reflections, dramatic lighting and a cyberpunk city background.",
+      "style": "Cyberpunk",
+      "aspectRatio": "3:4",
+      "tags": ["portrait", "neon", "cyberpunk"]
+    },
+    {
+      "id": 5,
+      "title": "Minimal Product Photography",
+      "category": "Product",
+      "mode": "image",
+      "prompt": "A premium product displayed on a clean minimal studio surface with soft shadows and professional commercial lighting.",
+      "style": "Minimal",
+      "aspectRatio": "1:1",
+      "tags": ["product", "commercial", "minimal"]
+    },
+    {
+      "id": 6,
+      "title": "Enchanted Forest",
+      "category": "Fantasy",
+      "mode": "image",
+      "prompt": "An enchanted forest filled with glowing plants, magical particles and mysterious pathways under moonlight.",
+      "style": "Fantasy",
+      "aspectRatio": "16:9",
+      "tags": ["forest", "magic", "moonlight"]
+    },
+    {
+      "id": 7,
+      "title": "Waterfall Cinematic Video",
+      "category": "Nature",
+      "mode": "video",
+      "prompt": "A cinematic video of a beautiful waterfall flowing through a lush green forest with gentle camera movement.",
+      "style": "Cinematic",
+      "aspectRatio": "16:9",
+      "tags": ["waterfall", "forest", "cinematic"]
+    },
+    {
+      "id": 8,
+      "title": "Futuristic City Animation",
+      "category": "Technology",
+      "mode": "video",
+      "prompt": "A cinematic aerial video moving through a futuristic city filled with flying cars, neon lights and towering skyscrapers.",
+      "style": "Sci-Fi",
+      "aspectRatio": "16:9",
+      "tags": ["city", "futuristic", "animation"]
+    },
+    {
+      "id": 9,
+      "title": "Ocean Waves",
+      "category": "Nature",
+      "mode": "video",
+      "prompt": "A peaceful cinematic video of turquoise ocean waves gently reaching a tropical beach during golden hour.",
+      "style": "Realistic",
+      "aspectRatio": "16:9",
+      "tags": ["ocean", "beach", "waves"]
+    },
+    {
+      "id": 10,
+      "title": "Abstract Motion Design",
+      "category": "Art",
+      "mode": "video",
+      "prompt": "An abstract motion design video featuring colorful geometric shapes smoothly transforming against a modern background.",
+      "style": "Abstract",
+      "aspectRatio": "1:1",
+      "tags": ["abstract", "motion", "design"]
+    }
+  ]
+}
