@@ -2,20 +2,20 @@
 
 **An AI-powered creative studio for image generation and creative workflows.**
 
-StudioFlow AI is a web application designed to provide a simple workspace for creating AI-generated images. Users can explore prompts, configure generation settings, generate images, download creations, and manage their accounts.
+StudioFlow AI is a web application designed to provide a simple workspace for creating AI generated images. Users can explore prompts, configure generation settings, generate images, download creations, and manage their accounts.
 
 ## Project Status
 
 ### Version 1 — Current Implementation
 
 - User registration and login.
-- Secure password hashing and JWT-based authentication.
-- Persistent login sessions using HTTP-only cookies.
-- User-specific conversation and generation history in the browser.
+- Secure password hashing and JWT based authentication.
+- Persistent login sessions using HTTP only cookies.
+- User specific conversation and generation history in the browser.
 - AI image generation powered by the fal.ai API.
 - Multiple image generation models.
 - Image aspect ratio and style selection.
-- Standard and high-quality generation options.
+- Standard and high quality generation options.
 - Prompt library with reusable creative prompts.
 - Image preview and download functionality.
 - Dark-themed, responsive creative workspace.
@@ -29,7 +29,7 @@ StudioFlow AI is a web application designed to provide a simple workspace for cr
 - More creative models and styles.
 - Improved conversation and project management.
 - Expanded generation history and organization.
-- Additional AI-powered creative tools.
+- Additional AI powered creative tools.
 
 Video generation is not currently enabled in Version 1 because the available API credentials do not provide access to an approved video generation model.
 
@@ -155,7 +155,7 @@ The application uses the fal.ai subscription workflow for image generation. Mode
 
 ## Future Scope
 
-The project is designed to evolve into a broader AI-powered creative workspace with support for video generation, advanced image editing, improved project organization, and additional creative workflows.
+The project is designed to evolve into a broader AI powered creative workspace with support for video generation, advanced image editing, improved project organization, and additional creative workflows.
 
 ## Repository
 
